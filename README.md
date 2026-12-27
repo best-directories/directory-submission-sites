@@ -48,6 +48,7 @@ Directories that list AI products: assistants, agents, models and AI-powered app
 | --- | ---: | :---: | --- |
 | [Submit AI Tools](https://submitaitools.org) | 76 | 7/10 | Free + paid |
 | [Pitchwall](https://pitchwall.co) | 68 | 7/10 | Free + paid |
+| [RankInPublic](https://rankinpublic.xyz/agents) | 55 | 10/10 | Free + paid |
 | [Whatisaitools](https://whatisaitools.com) | 55 | 8/10 | Free + paid |
 | [AgentWork.Tools](https://agentwork.tools) | 50 | 7/10 | Free + paid |
 | [Power Up Tools](https://poweruptools.com) | 48 | 8/10 | Free |
